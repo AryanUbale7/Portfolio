@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marjo Ballabani | Cloud Software Engineer</title>
+    <link rel="stylesheet" href="styles-about.css">
+    
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Modern Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Chart.js for Data Visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Cloud Dashboard Container -->
+    <div class="dashboard-container">
+        <!-- Header Section -->
+        <header class="dashboard-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="profile-section">
+                        <div class="avatar-container">
+                            <img src="image/avatar.png" alt="Marjo Ballabani" class="profile-avatar">
+                            <div class="status-indicator online"></div>
+                        </div>
+                        <div class="profile-info">
+                            <h1 class="profile-name">Aryan Ubale</h1>
+                            <p class="profile-title"> Student Of Information techonology</p>
+                            <div class="profile-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Mumbai, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <div class="header-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="3">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                       
+                       
+                    </div>
+                    <div class="header-actions">
+                        <a href="mailto:aryan@Ubale.me" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i>
+                            Contact Me
+                        </a>
+                        <a href="index.html" class="btn btn-secondary">
+                            <i class="fas fa-terminal"></i>
+                            Terminal View
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Dashboard Content -->
+        <main class="dashboard-main">
+            <!-- Navigation Tabs -->
+            <nav class="dashboard-nav">
+                <div class="nav-tabs">
+                    <button class="nav-tab active" data-tab="overview">
+                        <i class="fas fa-tachometer-alt"></i>
+                        Overview
+                    </button>
+                    <button class="nav-tab" data-tab="experience">
+                        <i class="fas fa-briefcase"></i>
+                        Experience
+                    </button>
+                    <button class="nav-tab" data-tab="skills">
+                        <i class="fas fa-code"></i>
+                        Skills
+                    </button>
+                    <button class="nav-tab" data-tab="projects">
+                        <i class="fas fa-project-diagram"></i>
+                        Projects
+                    </button>
+                    <button class="nav-tab" data-tab="education">
+                        <i class="fas fa-graduation-cap"></i>
+                        Education
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Tab Content -->
+            <div class="tab-content">
+                <!-- Overview Tab -->
+                <div class="tab-pane active" id="overview">
+                    <div class="dashboard-grid">
+                        <!-- About Me Card -->
+                        <div class="dashboard-card card-large">
+                            <div class="card-header">
+                                <h3><i class="fas fa-user"></i> About Me</h3>
+                            </div>
+                            <div class="card-content">
+                                <p>I am a passionate Information Technology Engineer and Full-Stack Developer who builds scalable applications and intelligent systems using the MERN stack and AI/ML (YOLOv8).</p>
+                                <div class="skills-preview">
+                                    <span class="skill-tag">React.js</span> [cite: 21, 38]
+<span class="skill-tag">Node.js</span> [cite: 21, 34]
+<span class="skill-tag">Python</span> [cite: 19, 49]
+<span class="skill-tag">MongoDB</span> [cite: 24, 61]
+<span class="skill-tag">YOLOv8</span> [cite: 68, 71]
+<span class="skill-tag">C++</span> 
+<span class="skill-tag">Netlify</span> [cite: 24, 66]
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Cloud Infrastructure Card -->
+                        <div class="dashboard-card">
+    <div class="card-header">
+        <h3><i class="fas fa-server"></i> Cloud & DB Deployment</h3>
+    </div>
+    <div class="card-content">
+        <div class="cloud-metrics">
+            <div class="metric">
+                <i class="fas fa-fire" style="color: #FFCA28;"></i>
+                <div>
+                    <span class="metric-value">Firebase</span>
+                    <span class="metric-label">Deployment</span>
+                </div>
+            </div>
+            <div class="metric">
+                <i class="fas fa-leaf" style="color: #4DB33D;"></i>
+                <div>
+                    <span class="metric-value">MongoDB</span>
+                    <span class="metric-label">Atlas Cloud</span>
+                </div>
+            </div>
+            <div class="metric">
+                <i class="fas fa-globe" style="color: #00C7B7;"></i>
+                <div>
+                    <span class="metric-value">Netlify</span>
+                    <span class="metric-label">Full-Stack Hosting</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                      <div class="dashboard-card">
+    <div class="card-header">
+        <h3><i class="fas fa-history"></i> Recent Milestones</h3>
+    </div>
+    <div class="card-content">
+        <div class="activity-item">
+            <div class="activity-icon" style="background: #e1f5fe; color: #03a9f4;">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="activity-content">
+                <p>Developing reusable React components at <strong>Bootcoding Pvt Ltd</strong> [cite: 41, 44]</p>
+                <span class="activity-time">Present</span>
+            </div>
+        </div>
+        <div class="activity-item">
+            <div class="activity-icon" style="background: #fff3e0; color: #ff9800;">
+                <i class="fas fa-eye"></i>
+            </div>
+            <div class="activity-content">
+                <p>Engineered YOLOv8 pipeline for <strong>Real-Time Hazard Detection</strong> </p>
+                <span class="activity-time">Jan 2026</span>
+            </div>
+        </div>
+        <div class="activity-item">
+            <div class="activity-icon" style="background: #f3e5f5; color: #9c27b0;">
+                <i class="fas fa-trophy"></i>
+            </div>
+            <div class="activity-content">
+                <p>Finalist (Top 50) at <strong>Generative AI Hackathon</strong>, Bengaluru [cite: 74, 75]</p>
+                <span class="activity-time">Sept 2025</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+                        <!-- Performance Metrics Card -->
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <h3><i class="fas fa-tachometer-alt"></i> Performance</h3>
+                            </div>
+                            <div class="card-content">
+                                <canvas id="performanceChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane" id="experience">
+    <div class="experience-timeline">
+        
+        <div class="timeline-item">
+            <div class="timeline-marker">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-header">
+                    <h3>Software Developer Intern</h3>
+                    <span class="company">Bootcoding Pvt Ltd</span>
+                    <span class="duration">Nov 2025 - Dec 2025</span>
+                </div>
+                <div class="timeline-body">
+                    <p>Developing and maintaining responsive frontend components using React.js and TypeScript. Converting UI/UX designs into clean, reusable state-managed modules.</p>
+                    <div class="achievements">
+                        <div class="achievement">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Converted complex designs into modular components</span>
+                        </div>
+                        <div class="achievement">
+                            <i class="fas fa-sync"></i>
+                            <span>Collaborated on UI performance optimization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-marker">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-header">
+                    <h3>3D Web Developer Intern</h3>
+                    <span class="company">Vaayu Robotics</span>
+                    <span class="duration">Nov 2025 - Dec 2025</span>
+                </div>
+                <div class="timeline-body">
+                    <p>Designed and developed the complete full-stack website from scratch. Built interactive UIs with React.js and managed dynamic content with Node.js and MongoDB.</p>
+                    <div class="achievements">
+                        <div class="achievement">
+                            <i class="fas fa-rocket"></i>
+                            <span>Built complete full-stack platform from scratch</span>
+                        </div>
+                        <div class="achievement">
+                            <i class="fas fa-database"></i>
+                            <span>Integrated REST APIs for dynamic management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-marker">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <div class="timeline-content">
+                <div class="timeline-header">
+                    <h3>MERN Stack Developer Intern</h3>
+                    <span class="company">Pixerfect Solution LLP</span>
+                    <span class="duration">Sept 2025 - Oct 2025</span>
+                </div>
+                <div class="timeline-body">
+                    <p>Optimized scalable backend services and REST APIs. Integrated calendar and Mailgun systems to streamline business processes.</p>
+                    <div class="achievements">
+                        <div class="achievement">
+                            <i class="fas fa-bolt"></i>
+                            <span>Improved automation/efficiency by 30%</span>
+                        </div>
+                        <div class="achievement">
+                            <i class="fas fa-server"></i>
+                            <span>Optimized scalable Node.js backend services</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+                        <div class="timeline-item">
+    <div class="timeline-marker">
+        <i class="fas fa-code"></i>
+    </div>
+    <div class="timeline-content">
+        <div class="timeline-header">
+            <h3>Full Stack Integration Developer</h3>
+            <span class="company">Self-Led / Academic Projects</span>
+            <span class="duration">Sept 2025 - Oct 2025</span>
+        </div>
+        <div class="timeline-body">
+            <p>Built an end-to-end full-stack pipeline integrating React UI with a Node.js API gateway and a FastAPI (Python) backend for complex data processing.</p>
+            <div class="achievements">
+                <div class="achievement">
+                    <i class="fas fa-microchip"></i>
+                    <span>Reduced integration complexity by 40%</span>
+                </div>
+                <div class="achievement">
+                    <i class="fas fa-project-diagram"></i>
+                    <span>Implemented seamless microservices communication</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                        <div class="timeline-item">
+    <div class="timeline-marker">
+        <i class="fas fa-eye"></i>
+    </div>
+    <div class="timeline-content">
+        <div class="timeline-header">
+            <h3>AI & Computer Vision Developer</h3>
+            <span class="company">Road Hazard Detection System (Project)</span>
+            <span class="duration">Jan 2026</span>
+        </div>
+        <div class="timeline-body">
+            <p>Engineered a robust Computer Vision pipeline using YOLOv8 to classify critical hazards from dashcam footage, leveraging transfer learning for real-time performance.</p>
+            <div class="achievements">
+                <div class="achievement">
+                    <i class="fas fa-database"></i>
+                    <span>Implemented 80/20 train/validation data splitting logic</span>
+                </div>
+                <div class="achievement">
+                    <i class="fas fa-bolt"></i>
+                    <span>Bypassed PyQt5 dependencies for low-latency execution</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                <div class="tab-pane" id="skills">
+    <div class="skills-dashboard">
+        <div class="skills-grid">
+            
+            <div class="skills-card">
+                <h3><i class="fas fa-cloud"></i> Cloud & Tools</h3>
+                <canvas id="cloudSkillsChart"></canvas>
+                <div class="skill-tags">
+                    <span class="skill-tag expert">Git</span>
+                    <span class="skill-tag expert">GitHub</span>
+                    <span class="skill-tag advanced">Netlify</span>
+                    <span class="skill-tag advanced">Firebase</span>
+                </div>
+            </div>
+
+            <div class="skills-card">
+                <h3><i class="fas fa-code"></i> Programming</h3>
+                <canvas id="programmingSkillsChart"></canvas>
+                <div class="skill-tags">
+                    <span class="skill-tag expert">JavaScript</span>
+                    <span class="skill-tag expert">Python</span>
+                    <span class="skill-tag advanced">C++</span>
+                    <span class="skill-tag expert">HTML5/CSS3</span>
+                </div>
+            </div>
+
+            <div class="skills-card">
+                <h3><i class="fas fa-layer-group"></i> Frameworks & AI</h3>
+                <canvas id="frameworksSkillsChart"></canvas>
+                <div class="skill-tags">
+                    <span class="skill-tag expert">React.js</span>
+                    <span class="skill-tag expert">Node.js</span>
+                    <span class="skill-tag expert">Express.js</span>
+                    <span class="skill-tag advanced">FastAPI</span>
+                    <span class="skill-tag advanced">YOLOv8</span>
+                </div>
+            </div>
+
+            <div class="skills-card">
+                <h3><i class="fas fa-database"></i> Databases</h3>
+                <div class="database-skills">
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>MongoDB</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="90" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>PostgreSQL</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="75" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>RESTful APIs</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="85" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+                <div class="tab-pane" id="projects">
+    <div class="projects-grid">
+        
+        <div class="project-card featured">
+            <div class="project-header">
+                <div class="project-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <div class="project-status">
+                    <span class="status-badge live">Completed</span>
+                </div>
+            </div>
+            <div class="project-content">
+                <h3>Real-Time Road Hazard Detection (YOLOv8)</h3>
+                <p>Developed a Computer Vision pipeline using YOLOv8 to classify road hazards from dashcam footage with low-latency performance.</p>
+                <div class="project-metrics">
+                    <div class="metric">
+                        <span class="metric-value">80/20</span>
+                        <span class="metric-label">Data Split</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">Low</span>
+                        <span class="metric-label">Latency</span>
+                    </div>
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">YOLOv8</span>
+                    <span class="tech-tag">PyTorch</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">OpenCV</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                <div class="project-status">
+                    <span class="status-badge live">Live</span>
+                </div>
+            </div>
+            <div class="project-content">
+                <h3>Full Stack Integration Pipeline</h3>
+                <p>Built an end-to-end pipeline where Node.js acts as an API gateway between React UI and a FastAPI backend for heavy data processing.</p>
+                <div class="project-metrics">
+                    <div class="metric">
+                        <span class="metric-value">40%</span>
+                        <span class="metric-label">Complexity ↓</span>
+                    </div>
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">React.js</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">FastAPI</span>
+                    <span class="tech-tag">REST APIs</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <div class="project-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="project-status">
+                    <span class="status-badge development">Deployed</span>
+                </div>
+            </div>
+            <div class="project-content">
+                <h3>VerityAI - Verification Platform</h3>
+                <p>Designed an AI-powered verification platform with a responsive React frontend and MongoDB integration for data management.</p>
+                <div class="project-metrics">
+                    <div class="metric">
+                        <span class="metric-value">MERN</span>
+                        <span class="metric-label">Stack</span>
+                    </div>
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">MongoDB</span>
+                    <span class="tech-tag">Express.js</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Netlify</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+                <div class="tab-pane" id="education">
+    <div class="education-container">
+        <div class="education-grid">
+            
+            <div class="education-card">
+                <div class="education-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <div class="education-content">
+                    <h3>Bachelor of Engineering (IT)</h3>
+                    <p class="institution">Shree L.R. Tiwari College of Engineering</p>
+                    <p class="duration">Aug 2024 - May 2028</p>
+                    <p class="description">Currently pursuing an Information Technology undergraduate degree. Focused on Data Structures, Algorithms, and System Programming. <strong>CGPA (FY): 7.03</strong> [cite: 4, 5, 6, 26]</p>
+                </div>
+            </div>
+
+            <div class="education-card">
+                <div class="education-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="education-content">
+                    <h3>Higher Secondary Certificate (XII)</h3>
+                    <p class="institution">Vasantrao Naik Jr. College</p>
+                    <p class="duration">Mar 2022 - Apr 2023</p>
+                    <p class="description">Completed HSC with <strong>66.00%</strong> in the Science stream with a minor in Computer Science with highest honors. [cite: 11, 12, 13, 14, 28]</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="certifications-section">
+            <h3><i class="fas fa-award"></i> Achievements & Hackathons</h3>
+            <div class="certifications-grid">
+                
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-trophy" style="color: #FFD700;"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h4>Generative AI Hackathon Finalist</h4>
+                        <p>Bengaluru Top 50 Finalist</p>
+                        <span class="cert-date">Sept 2025</span>
+                        <p style="font-size: 0.85rem; margin-top: 5px;">Designed a Generative AI prototype focusing on intelligent data solutions. [cite: 74, 75, 76]</p>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-google" style="color: #4285F4;"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h4>Build and Grow AI Hackathon 2.0</h4>
+                        <p>GDG Cloud Mumbai - Team Trident AI</p>
+                        <span class="cert-date">Jan 2026</span>
+                        <p style="font-size: 0.85rem; margin-top: 5px;">Collaboratively designed and built AI-based solutions in a team environment. [cite: 90, 91, 96]</p>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fab fa-aws" style="color: #FF9900;"></i>
+                    </div>
+                    <div class="cert-content">
+                        <h4>SuperHack 2025 - Global AI</h4>
+                        <p>AWS & Hack2Skill Organizer</p>
+                        <span class="cert-date">Oct 2025</span>
+                        <p style="font-size: 0.85rem; margin-top: 5px;">Developed AI-driven solutions for real-world IT management challenges. [cite: 83, 85, 88]</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Custom JavaScript -->
+    <script src="dashboard.js"></script>
+</body>
+</html>
